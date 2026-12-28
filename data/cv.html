@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Seungwon Oh — Curriculum Vitae</title>
+    <meta name="author" content="Seungwon Oh">
+    <meta name="description" content="Curriculum vitae of Seungwon Oh, Ph.D. student at GIST.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="../images/favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../images/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../images/favicon/apple-touch-icon.png">
+    <link rel="stylesheet" type="text/css" href="../stylesheet.css">
+    <link rel="stylesheet" type="text/css" href="cv.css">
+  </head>
+
+  <!--
+    Layout: MIT CAPD sample resumes, "PhD resume sample 2" (see cv.css).
+    CV.pdf is printed from this page; regenerate it after every edit (command in ../AGENTS.md).
+    Publications mirror ../index.html — update both together.
+  -->
+  <body class="cv-page">
+    <main class="cv">
+      <p class="cv-nav">
+        <a href="../">Home</a> &nbsp;/&nbsp;
+        <a href="CV.pdf">PDF</a>
+      </p>
+
+      <header>
+        <h1 class="cv-name">Seungwon Oh</h1>
+        <p class="cv-contact">
+          Department of AI, GIST &nbsp;•&nbsp; 123 Cheomdangwagi-ro, Buk-gu, Gwangju 61005, Korea
+        </p>
+        <p class="cv-contact">
+          Email: <a href="mailto:sw980907@gm.gist.ac.kr">sw980907@gm.gist.ac.kr</a> &nbsp;•&nbsp; Website: <a href="https://marvin-oh.github.io/">marvin-oh.github.io</a> &nbsp;•&nbsp; GitHub: <a href="https://github.com/marvin-oh">github.com/marvin-oh</a> &nbsp;•&nbsp; <a href="https://scholar.google.com/citations?user=aFgeYz0AAAAJ&amp;hl=en">Google Scholar</a>
+        </p>
+      </header>
+
+      <section class="cv-section">
+        <h2>Research Interests</h2>
+        <p>
+          Reinforcement Learning, Continual Learning, and Policy Adaptation
+        </p>
+      </section>
+
+      <section class="cv-section">
+        <h2>Education</h2>
+        <div class="cv-entry">
+          <div class="cv-row"><strong>Gwangju Institute of Science and Technology (GIST), Gwangju, Korea</strong><span>2023–present</span></div>
+          <p><strong>Ph.D. Student (Integrated M.S./Ph.D. Program), Department of AI.</strong></p>
+          <ul>
+            <li>Advisor: Prof. Kyung-Joong Kim</li>
+          </ul>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-row"><strong>Soongsil University, Seoul, Korea</strong><span>2017–2023 (incl. 2 years of military service)</span></div>
+          <p><strong>B.S., AI Convergence.</strong></p>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2>Research Projects</h2>
+        <!-- One entry per line of work: title ... period, then topics ... institution. -->
+        <div class="cv-entry">
+          <div class="cv-row"><strong>Adaptation of Pretrained Policies</strong><span>2026–present</span></div>
+          <div class="cv-row"><em>VLA fine-tuning, residual reinforcement learning, data curation</em><em>Cognition &amp; Intelligence Lab, GIST</em></div>
+          <ul>
+            <li><strong>Policy Refinement</strong>: learning corrections to the actions of pretrained policies through residual reinforcement learning, to improve their task performance.</li>
+            <li><strong>Data Utility</strong>: studying how the composition of demonstration data affects its usefulness for fine-tuning pretrained policies.</li>
+          </ul>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-row"><strong>Loss of Plasticity in Neural Networks</strong><span>2024–2026</span></div>
+          <div class="cv-row"><em>Continual learning, optimization dynamics</em><em>Cognition &amp; Intelligence Lab, GIST</em></div>
+          <ul>
+            <li><strong>Factor Imbalance</strong> (ICML 2026 workshop): analysis linking plasticity loss in low-rank networks to an imbalance between their two factors.</li>
+            <li><strong>FIRE</strong> (ICLR 2026 oral): re-initialization that restores plasticity with minimal change to the learned weights.</li>
+            <li><strong>AID</strong> (ICML 2025): dropout-inspired activation function whose implicit regularization improves generalization and plasticity.</li>
+            <li><strong>Soft Weight Rescaling</strong> (arXiv 2025): scales down weight parameters during training to improve plasticity while preserving learned knowledge.</li>
+          </ul>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-row"><strong>Multi-Agent Reinforcement Learning</strong><span>2023–2026</span></div>
+          <div class="cv-row"><em>Parameter sharing, behavioral diversity, generalization to unseen environments</em><em>Cognition &amp; Intelligence Lab, GIST</em></div>
+          <ul>
+            <li><strong>Prism</strong> (IEEE Access 2026): formulates parameter sharing as combining shared bases differently for each agent, enabling diverse behaviors.</li>
+            <li><strong>RaidEnv</strong> (IEEE ToG 2024): benchmark for automated game balancing, where cooperative agents must generalize to unseen game content.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Newest first within each section; * marks equal contribution. cv-keep: the section is not split across printed pages. -->
+      <section class="cv-section cv-keep">
+        <h2>Conference Publications</h2>
+        <p class="cv-note">* denotes equal contribution.</p>
+        <p class="cv-pub">Isaac Han, Sangyeon Park, <strong>Seungwon Oh</strong>, Donghu Kim, Hojoon Lee, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/8a47999fdfecfd0ab2730487d87b0b47-Abstract-Conference.html">FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability-Plasticity Tradeoff</a>”, <em>International Conference on Learning Representations (ICLR)</em>, 2026. Oral presentation.</p>
+        <p class="cv-pub">Sangyeon Park, Isaac Han, <strong>Seungwon Oh</strong>, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://proceedings.mlr.press/v267/park25b.html">Activation by Interval-wise Dropout: A Simple Way to Prevent Neural Networks from Plasticity Loss</a>”, <em>International Conference on Machine Learning (ICML)</em>, PMLR 267, 2025.</p>
+        <p class="cv-pub"><strong>Seungwon Oh</strong>*, Insik Chung*, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://ieeexplore.ieee.org/document/10645579">LangBirds: An Agent for Angry Birds using a Large Language Model</a>”, <em>IEEE Conference on Games (CoG)</em>, 2024.</p>
+      </section>
+
+      <section class="cv-section cv-keep">
+        <h2>Journal Publications</h2>
+        <p class="cv-pub">Kyungbeom Kim, <strong>Seungwon Oh</strong>, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://ieeexplore.ieee.org/abstract/document/11738578">Prism: Spectral Parameter Sharing for Multi-Agent Reinforcement Learning</a>”, <em>IEEE Access</em>, 14 (2026), <span class="cv-nw">pp. 164224–164237</span>.</p>
+        <p class="cv-pub"><span class="cv-nw">Hyeon-Chang Jeon</span>*, <span class="cv-nw">In-Chang Baek</span>*, <span class="cv-nw">Cheong-mok Bae</span>, Taehwa Park, Wonsang You, Taegwan Ha, Hoyoun Jung, Jinha Noh, <strong>Seungwon Oh</strong>, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://ieeexplore.ieee.org/document/10330736">RaidEnv: Exploring New Challenges in Automated Content Balancing for Boss Raid Games</a>”, <em>IEEE Transactions on Games</em>, 16 (2024), <span class="cv-nw">pp. 645–658</span>.</p>
+        <p class="cv-pub">Isaac Han, <strong>Seungwon Oh</strong>, Hoyoun Jung, Insik Chung, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://ieeexplore.ieee.org/document/10287161">Monte Carlo and Temporal Difference Methods in Reinforcement Learning [AI-eXplained]</a>”, <em>IEEE Computational Intelligence Magazine</em>, 18 (2023), <span class="cv-nw">pp. 64–65</span>.</p>
+      </section>
+
+      <section class="cv-section cv-keep">
+        <h2>Workshop Papers and Preprints</h2>
+        <p class="cv-pub"><strong>Seungwon Oh</strong> &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://openreview.net/forum?id=EvqGp86jSU">Factor Imbalance and Plasticity Loss in Low-Rank Factorized Networks</a>”, <em>ICML Workshop on Continual Adaptation at Scale: Towards Sustainable AI (CATS)</em>, 2026.</p>
+        <p class="cv-pub">Eunju Kwon, <strong>Seungwon Oh</strong>, <span class="cv-nw">In-Chang Baek</span>, Yucheon Park, Gyungbo Kim, JaeYoung Moon, Yunho Choi, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://arxiv.org/abs/2510.25725">A Humanoid Visual-Tactile-Action Dataset for Contact-Rich Manipulation</a>”, <em>IROS Workshop on Robotic Fine Manipulation: Integrating Tactile, Visual, and Intelligent Control (RoboFineMani)</em>, 2025. Oral presentation.</p>
+        <p class="cv-pub"><strong>Seungwon Oh</strong>*, Sangyeon Park*, Isaac Han, &amp; <span class="cv-nw">Kyung-Joong Kim</span>, “<a href="https://arxiv.org/abs/2507.04683">Recovering Plasticity of Neural Networks via Soft Weight Rescaling</a>”, <em>arXiv:2507.04683</em>, 2025.</p>
+      </section>
+
+      <section class="cv-section cv-keep">
+        <h2>Academic Experience</h2>
+        <div class="cv-entry">
+          <div class="cv-row"><strong>Gwangju Institute of Science and Technology (GIST), Gwangju, Korea</strong><span>Mar 2025–Jun 2025</span></div>
+          <p><em>Teaching Assistant, Reinforcement Learning</em></p>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-row"><strong>Cognition &amp; Intelligence Lab, GIST, Gwangju, Korea</strong><span>Jul 2022–Feb 2023</span></div>
+          <p><em>Research Intern</em></p>
+        </div>
+      </section>
+
+      <!-- One bullet per tool: bold name, then what it was used for. -->
+      <section class="cv-section cv-keep">
+        <h2>Skills</h2>
+        <ul>
+          <li><strong>RLinf</strong>: fine-tuned vision-language-action models, including OpenVLA-OFT, with reinforcement learning, extending the framework with custom rollout collection.</li>
+          <li><strong>ManiSkill</strong>: trained visual reinforcement learning policies in simulation and deployed them on a real SO-101 robot arm.</li>
+          <li><strong>LeRobot</strong>: trained visual-tactile imitation learning policies (ACT) on teleoperated data from a Unitree G1 humanoid with Inspire Hands.</li>
+          <li><strong>LLaMA-Factory</strong>: fine-tuned Qwen3-8B into a multi-game LLM agent for the Orak Game Agent Challenge 2025, building its training data from heuristic and LLM-generated gameplay.</li>
+          <li><strong>MuJoCo</strong>: built contact-rich humanoid manipulation tasks with tactile sensing on top of HumanoidBench.</li>
+          <li><strong>Isaac Gym</strong>: integrated the Unitree G1 humanoid into the HumanVLA framework, including human motion retargeting.</li>
+          <li><strong>Isaac Sim</strong>: built a digital-twin kitchen environment for humanoid manipulation, then re-implemented it in Isaac Lab.</li>
+          <li><strong>Unity</strong>: built a multi-agent reinforcement learning environment for the RaidEnv game simulator using the ML-Agents Toolkit.</li>
+          <li><strong>JAX</strong>: built a reinforcement learning environment for a Match-3 puzzle game with special pieces and blockers, using Jumanji.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
